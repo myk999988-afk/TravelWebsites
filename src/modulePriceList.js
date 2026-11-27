@@ -13,3 +13,7 @@ function applyDiscount(price , discount)
 {
     return 
 }
+
+function hello(){
+    alert("helloworld")
+}
